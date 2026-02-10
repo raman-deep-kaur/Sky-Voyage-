@@ -54,19 +54,4 @@ The application uses wind data from the Aviation Weather Center to determine the
     tzdata==2023.3
     Werkzeug==3.0.1
 
-## Usage
 
-    1. Clone this repo
-
-    2. Set up the env:
-        python -m venv venv
-        source venv/optimal_flight_path/bin/activate
-        make requirements/requirements.txt
-
-    3. Run: (all commands are run from the _optimal_flight_path/_ directory)
-        python src/make_penalties_nodes.py
-        python src/make_path.py
-        python src/webserver.py
-        
-    4. Connect to the frontend:
-        Type localhost:5000 in a browser to see the frontend
